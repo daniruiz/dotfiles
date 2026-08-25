@@ -18,6 +18,7 @@ linux-firmware
 
 # GNOME
 baobab
+ffmpegthumbnailer
 file-roller
 flatpak
 fwupd
@@ -47,6 +48,9 @@ gvfs-gphoto2
 gvfs-mtp
 gvfs-nfs
 gvfs-smb
+gst-libav
+gst-plugins-ugly
+gst-plugin-va
 libgit2-glib
 loupe
 mission-center
