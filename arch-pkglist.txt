@@ -31,9 +31,9 @@ gnome-control-center
 gnome-disk-utility
 gnome-font-viewer
 gnome-keyring
-gnome-music
 gnome-shell
 gnome-shell-extensions
+gnome-extensions-app
 gnome-software
 gnome-terminal
 gnome-text-editor
@@ -43,7 +43,6 @@ gnome-weather
 grilo-plugins
 gvfs-afc
 gvfs-goa
-gvfs-google
 gvfs-gphoto2
 gvfs-mtp
 gvfs-nfs
@@ -101,4 +100,3 @@ flat-remix
 flat-remix-gnome
 gnome-browser-connector
 yay
-
